@@ -7,7 +7,7 @@
 
 A high-precision, client-side web application designed to calculate the time duration between two dates instantly. Featuring a modern, cosmic-themed UI, this tool provides detailed breakdowns in years, months, weeks, and days, along with total duration metrics.
 
-### 🚀 **[LIVE DEMO: doodax.com](https://doodax.com)**
+### 🚀 **[LIVE DEMO: doodax.com](https://doodax.com/tools/age-calculator/index.html)**
 
 ---
 
