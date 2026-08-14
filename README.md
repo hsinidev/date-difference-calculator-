@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Date Difference Calculator 
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Date%20Difference%20Calculat&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Date Difference Calculator  Header Banner" />
+
+  <h1>🚀 Date Difference Calculator </h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/date-difference-calculator-"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Date Difference Calculator ** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -25,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -32,81 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# 📅 Date Difference & Age Calculator
-
-
-A high-precision, client-side web application designed to calculate the time duration between two dates instantly. Featuring a modern, cosmic-themed UI, this tool provides detailed breakdowns in years, months, weeks, and days, along with total duration metrics.
-
-### 🚀 **[LIVE DEMO: doodax.com](https://doodax.com/tools/age-calculator/index.html)**
-
----
-
-## ✨ Features
-
-*   **Precision Calculation:** Accounts for leap years, variable month lengths, and time zones.
-*   **Inclusive/Exclusive Modes:** Option to include the end date in the final count.
-*   **Instant Results:** Real-time processing using native JavaScript `Date` objects.
-*   **Privacy First:** 100% Client-side. No data is ever sent to a server.
-*   **Responsive Design:** Fully optimized for mobile, tablet, and desktop.
-*   **SEO Optimized:** Built with semantic HTML, JSON-LD Schema, and fast load times.
-
-## 📂 Project Structure
-
-```bash
-/
-├── public/
-│   ├── favicon.svg      # App Icon
-│   ├── robots.txt       # Search Engine Instructions
-│   └── sitemap.xml      # Site Map for Crawlers
-├── src/
-│   ├── components/
-│   │   ├── DateDifferenceCalculator.tsx  # Main Logic & UI
-│   │   └── ThemeLayout.tsx               # Layout, Navbar, Footer, Modals
-│   ├── utils/
-│   │   ├── DateMath.ts      # Core Calculation Logic
-│   │   └── SeoArticle.tsx   # Extensive SEO Content Component
-│   ├── App.tsx              # Root Component
-│   └── index.tsx            # Entry Point
-├── index.html           # Main HTML file with Metadata
-├── metadata.json        # Permissions Config
-└── README.md            # Documentation
-```
-
-## 🛠️ Installation
-
-1.  **Clone the repository**
-    ```bash
-    git clone https://github.com/hsinidev/date-difference-calculator.git
-    ```
-2.  **Install dependencies**
-    ```bash
-    npm install
-    ```
-3.  **Run locally**
-    ```bash
-    npm start
-    ```
-
-## 🔍 SEO Strategy
-
-This project implements a robust SEO strategy including:
-*   **Structured Data (JSON-LD):** `WebApplication`, `Article`, and `FAQPage` schemas.
-*   **Semantic HTML:** Proper use of `<header>`, `<main>`, `<article>`, and headings.
-*   **Performance:** Optimized assets and minimal bundle size.
-*   **Content:** A comprehensive 3500+ word guide embedded in the application.
-
-
-
----
-
-<div align="center">
-  <strong>Powered by HSINI MOHAMED</strong><br>
-  <a href="https://doodax.com">doodax.com</a> | <a href="https://github.com/hsinidev">GitHub</a>
-</div>
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
